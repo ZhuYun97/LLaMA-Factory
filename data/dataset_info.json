@@ -1,4 +1,1196 @@
 {
+  "Euclid30K_distilled": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/processed_jsonl/Euclid30K.jsonl",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "caption_augmented_cot"
+    }
+  },
+  "mmcl_round1_distilled": {
+    "file_name": "/mnt/dhwfile/raise/user/shangxiaoran/adaptive_runs_sft_new/round_1/sft/sft_data.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images",
+      "system": "system"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "mmcl_round2_distilled": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/LLaMA-Factory/sft_round2.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images",
+      "system": "system"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "geometry3k_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-geometry3k(mathv360k).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "visualwebinstruct_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-visualwebinstruct(filtered).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmopenr1-8k_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/mmopenr1-8k.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geo170k_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-geo170k(qa).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "tqa_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-tqa.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "sqa_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-scienceqa.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "VisualSphinx_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/VisualSphinx.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ai2d_merged_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason_final/FineVision-ai2d_merged.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "raven_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/FineVision-raven.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "GameQA-140K_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/GameQA-140K.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "PuzzleQA_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/PuzzleQA.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "Zebra-CoT-Physics_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/Zebra-CoT-Physics.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "MMK12_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/MMK12.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "BMMR_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/BMMR.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "llavacot_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/LLaVA-CoT.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ViRL39K_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/ViRL39K.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "WaltonColdStart_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/WaltonColdStart.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "WeMath2-Pro_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/WeMath2-Pro.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "WeMath2-SFT_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/WeMath2-SFT.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "WeMath2-Standard_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/WeMath2-Standard.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "caption_augmented_cot" 
+    }
+  },
+  "mmr1_distilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/mmfinereason/resized_512_processed/MMR1_filtered.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "Euclid30K_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/euclid30k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geometry3k_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/geometry3k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ai2d_merged_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/ai2d_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "visualwebinstruct_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/webinstruct_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmopenr1-8k_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/mmopenr1-8k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geo170k_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/geo170k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "tqa_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/FineVision-tqa_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "sqa_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/FineVision-scienceqa_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "VisualSphinx_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/VisualSphinx_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmr1_distilled_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/MMR1_filtered_image_clean.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "Euclid30K_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/Euclid30K.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geometry3k_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/geometry3k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ai2d_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/FineVision-ai2d_merged.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "visualwebinstruct_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/webinstruct.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmopenr1_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/mmopenr1-8k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geo170k_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/geo170k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "BMMR_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/BMMR.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "raven_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/FineVision-raven.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "sqa_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/FineVision-scienceqa.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "tqa_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/FineVision-tqa.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "gameqa_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/GameQA-140K.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmr1_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/MMR1.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmr1_distilled_filtered_one_matched_ngram": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/ngram_filtered/MMR1.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "llavacot_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/LLaVA-CoT.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "MMK12_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/MMK12.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "puzzleqa_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/PuzzleQA.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "virl_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/ViRL39K.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "VisualSphinx_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/VisualSphinx.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "walton_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/WaltonColdStart.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathpro_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/WeMath2-Pro.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathsft_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/WeMath2-SFT.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathstandard_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/WeMath2-Standard.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "zebra_distilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/failrate_matched/Zebra-CoT-Physics.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "Euclid30K_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/euclid30k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geometry3k_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/geometry3k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ai2d_merged_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/ai2d.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "visualwebinstruct_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/webinstruct.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmopenr1-8k_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/alpaca_format/mmopenr1.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "geo170k_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/clean/alpaca_format/geo170k.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "walton_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/WaltonColdStart.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "sqa_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/FineVision-scienceqa.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "tqa_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/FineVision-tqa.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathsft_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/WeMath2-SFT.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathpro_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/WeMath2-Pro.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "wemathstandard_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/WeMath2-Standard.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmr1_200k_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/MMR1_200K_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "mmr1_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/MMR1.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "MMK12_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/MMK12.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "puzzleqa_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/PuzzleQA.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "ai2d_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/FineVision-ai2d_merged.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "zebra_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/Zebra-CoT-Physics.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "virl_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/ViRL39K.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "llavacot_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/LLaVA-CoT.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "gameqa_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/GameQA-140K.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "raven_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/FineVision-raven.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "BMMR_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/BMMR.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "VisualSphinx_distilled_filtered_one": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_filter/VisualSphinx.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "qwen3vl_235b_thinking_response"
+    }
+  },
+  "Euclid30K_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/Euclid30K.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "geometry3k_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-geometry3k(mathv360k).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "tqa_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-tqa.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "answer"
+    }
+  },
+  "sqa_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-scienceqa.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "answer"
+    }
+  },
+  "ai2d_merged_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-ai2d_merged.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "visualwebinstruct_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-visualwebinstruct(filtered).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "mmopenr1-8k_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/mmopenr1-8k.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "geo170k_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/FineVision-geo170k(qa).parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "mmr1_nondistilled_filtered": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/MMR1_filtered_image.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "original_answer"
+    }
+  },
+  "mmr1_nondistilled": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/MMR1.parquet",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "original_answer"
+    }
+  },
+  "Euclid30K_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/euclid30k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "answer"
+    }
+  },
+  "geometry3k_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/geometry3k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "ai2d_merged_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/ai2d_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "visualwebinstruct_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/webinstruct_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "mmopenr1-8k_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/mmopenr1-8k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "geo170k_nondistilled_filtered_one_matched": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/fail_score/with_scores/answer_matching/geo170k_filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "mathv360k": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/MathV360K/mathv360k.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    }
+  },
+  "visionr1_mulberry": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/Vision-R1-cold/vision_r1_mulberry_sft_full_absolute.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    }
+  },
+  "visionr1_llavacot": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/Vision-R1-cold/vision_r1_llava_cot_full_absolute.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    }
+  },
+  "fv_math_2k5": {
+    "file_name": "fv_math_2k5.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "llava_cot_100k": {
+    "file_name": "llava-cot-100k.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "fv_math_gemini_15k": {
+    "file_name": "fv_math_gemini_15k.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "geo170k": {
+    "file_name": "geo170k.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "CoSyn_400K": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/CoSyn-400K.filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "mulberry": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/mulberry_sft.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "marvis": {
+    "file_name": "/mnt/dhwfile/raise/user/shangxiaoran/dataset/MAVIS-Geometry/sft_data.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "wemath": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/wemath.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "GeomVerse": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/GeomVerse.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "MM_MathInstruct": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/MM-MathInstruct.filtered.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "solution"
+    }
+  },
+  "llava_instruct_150k": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/llava_instruct_150k.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
+  "mmopenr1": {
+    "file_name": "/mnt/dhwfile/raise/dcvlr/datasets/scivqa/processed/mmopenr1-8k.parquet",
+    "formatting": "alpaca",
+    "split": "train",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "walton": {
+    "hf_hub_url": "/mnt/dhwfile/raise/user/zhuyun/Multimodal-Cold-Start_filtered",
+    "columns": {
+      "prompt": "problem",
+      "images": "images",
+      "response": "answer"
+    }
+  },
+  "M3CoT": {
+    "hf_hub_url": "/mnt/dhwfile/raise/user/zhuyun/M3CoT",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "R1-Onevision": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/R1-Onevision-processed/r1-onevision.cleaned.jsonl", 
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image_path"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "assistant"
+    }
+  },
+  "HoneyBee": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/honeybee.json",
+    "columns": {
+      "prompt": "question",
+      "images": "image_path",
+      "response": "cot"
+    }
+  },
+  "openthoughts3": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/DataProcess/OpenThoughts3.json",
+    "columns": {
+      "prompt": "question",
+      "response": "cot"
+    }
+  },
+  "VLAA-Thinking-SFT-126K": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/VLAA-Thinking/VLAA-Thinking-SFT-126K_format.jsonl",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "answer"
+    }
+  },
+  "Zebra-CoT": {
+    "hf_hub_url": "/mnt/dhwfile/raise/dcvlr/datasets/Zebra-CoT",
+    "columns": {
+      "prompt": "question",
+      "images": "image",
+      "response": "solution"
+    }
+  },
+  "OpenMMReasoner-SFT-874K": {
+    "hf_hub_url": "/mnt/dhwfile/raise/user/zhuyun/OpenMMReasoner-SFT-874K",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image_path"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "assistant"
+    }
+  },
+  "OpenVLThinker-sft-iter3": {
+    "hf_hub_url": "/mnt/dhwfile/raise/user/zhuyun/OpenVLThinker-sft-iter3",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages",
+      "images": "images"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "MMInstruct-GPT4V": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/MMInstruct-GPT4V/jsons_all/qa_en.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
+  "llava_665k": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/llava-150k/llava_665k_format.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "image"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
+  "openmmreasoner_mllm": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/OpenMMReasoner-SFT-874K/formatted_multimodal.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    },
+   "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
+  "openmmreasoner_text": {
+    "file_name": "/mnt/dhwfile/raise/user/zhuyun/OpenMMReasoner-SFT-874K/formatted_text_only.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "from",
+      "content_tag": "value",
+      "user_tag": "human",
+      "assistant_tag": "gpt"
+    }
+  },
   "identity": {
     "file_name": "identity.json"
   },

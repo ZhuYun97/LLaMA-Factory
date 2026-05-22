@@ -177,3 +177,12 @@ wandb/
 swanlog/
 generated_predictions.jsonl
 predictions_score.json
+eval_lz/outputs/
+eval_lz/outputs_mathv/
+eval_results/
+re_eval_results/
+data/geo170k.json
+data/llava-cot-100k.json
+draw.ipynb
+eccv_subdatasets.pdf
+output.png

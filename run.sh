@@ -1,0 +1,13 @@
+# srun -p belt_road --gres=gpu:8 llamafactory-cli train examples/train_full/wemath.yaml
+# srun -p belt_road --gres=gpu:8 llamafactory-cli train examples/train_full/geomverse.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/geo170k.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/geomverse.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/llava_cot_100k.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/llava_instruct_150k.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/m3cot.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/mathv360.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/mmopenr1.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/mulberry.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/visionr1.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/walton.yaml
+srun -p raise --gres=gpu:8 llamafactory-cli train examples/qwen2vl/wemath.yaml

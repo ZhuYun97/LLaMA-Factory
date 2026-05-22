@@ -16,6 +16,8 @@ import os
 import subprocess
 import sys
 from copy import deepcopy
+from PIL import ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES = True
 
 
 USAGE = (
